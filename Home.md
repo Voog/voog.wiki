@@ -1,1 +1,3 @@
 Welcome to the Voog developers wiki — a place for neat tricks, dirty hacks and overall information on how to develop websites on the Voog platform.
+
+[Custom text format](https://github.com/Voog/voog/wiki/Custom-text-format)
