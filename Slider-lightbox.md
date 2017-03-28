@@ -1,6 +1,6 @@
 # Adding lightbox support for slider
 
-Slider dosen't support opening image with lightbox. Adding below code to you site will add support for this.
+Slider dosen't support opening image with lightbox. Adding below code to your site will add support for this.
 
 NOTES:
 * Supports multiple sliders on same page
