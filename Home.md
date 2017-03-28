@@ -3,3 +3,5 @@ Welcome to the Voog developers wiki — a place for neat tricks, dirty hacks and
 [Custom text format](https://github.com/Voog/voog/wiki/Custom-text-format)
 
 [Codelab Voog utilities](https://bitbucket.org/codelab-solutions/vooglab)
+
+[Slider lightbox support](https://github.com/Voog/voog/wiki/Slider-lightbox)
