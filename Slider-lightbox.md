@@ -8,7 +8,7 @@ NOTES:
 
 ```javascript
 <script>
-  var galleryEls = document.querySelectorAll('[data-gallery-id]');
+  var galleryEls = document.querySelectorAll('.edys-gallery-slider[data-gallery-id]');
 
   galleryEls.forEach(function(galleryEl) {
       var photoEls = Array.prototype.slice.call(galleryEl.querySelectorAll('[data-gallery-photo-id]'), 0);
