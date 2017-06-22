@@ -1,4 +1,4 @@
-```
+```liquid
 {% comment %}sorting subpages by their data attributes {% endcomment %}
 
 {% assign sort_array_str = "" %}
