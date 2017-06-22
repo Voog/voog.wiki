@@ -9,3 +9,5 @@ Welcome to the Voog developers wiki — a place for neat tricks, dirty hacks and
 [Creating product duplicates with the API](https://github.com/Voog/voog/wiki/Making-product-duplicates-using-the-API)
 
 [Tracking Ecommerce in Google Analytics](https://github.com/randohinn/Voog-GACommerce)
+
+[Sorting pages by data values](https://github.com/Voog/voog/wiki/Workaround-for-sorting-pages-by-data-values)
