@@ -2,6 +2,8 @@ Welcome to the Voog developers wiki — a place for neat tricks, dirty hacks and
 
 [Custom text format](https://github.com/Voog/voog/wiki/Custom-text-format)
 
+[Capturing different image sizes with one drop area](https://github.com/Voog/voog/wiki/Capturing-different-image-sizes-with-one-drop-area)
+
 [Codelab Voog utilities](https://bitbucket.org/codelab-solutions/vooglab)
 
 [Slider lightbox support](https://github.com/Voog/voog/wiki/Slider-lightbox)
