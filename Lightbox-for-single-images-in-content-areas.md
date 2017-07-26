@@ -1,0 +1,1 @@
+Guide with assets: https://gist.github.com/mikkpr/b6361f4f394e57e518ddfe6b2593953e
