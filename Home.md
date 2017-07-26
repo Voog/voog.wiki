@@ -15,3 +15,5 @@ Welcome to the Voog developers wiki — a place for neat tricks, dirty hacks and
 [Making Ecomerce variations look pretty](https://github.com/randohinn/Voog-Variaator)
 
 [Sorting pages by data values](https://github.com/Voog/voog/wiki/Workaround-for-sorting-pages-by-data-values)
+
+[Lightbox for single images in content areas](https://github.com/Voog/voog/wiki/Adding-lightbox-to-all-content-area-images)
