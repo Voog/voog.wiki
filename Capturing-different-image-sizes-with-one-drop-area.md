@@ -1,6 +1,6 @@
 # Capturing different image sizes with one drop area
 
-This method expects you have at least 2 image data types under your data model (e.g `image`, `image_thumbnail`).
+This method expects you have at least 2 image data types under your data model (e.g `photo`, `photo_thumbnail`).
 
 Followed by in your element.tpl layout:
 
