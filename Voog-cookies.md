@@ -34,3 +34,7 @@ Set by Voog statistics service when Voog visitors statistics is enabled (`site.a
 * Creation moment: Visit
 * Expiry date: 30 minutes
 * Data used: Used to track single visit on site.
+
+### External links
+
+[Cookies and GDPR and e-Privacy Regulation compliance](https://cookie-script.com/gdpr-and-e-privacy-regulation-compliance.html)
