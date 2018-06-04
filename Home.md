@@ -12,6 +12,8 @@ Welcome to the Voog developers wiki — a place for neat tricks, dirty hacks and
 
 [Tracking Ecommerce in Google Analytics](https://gitlab.com/randohinn/Voog-GACommerce)
 
+[Voog cookies](https://github.com/Voog/voog/wiki/Voog-cookies)
+
 [Making Ecomerce variations look pretty](https://gitlab.com/randohinn/Voog-Variaator)
 
 [Sorting pages by data values](https://github.com/Voog/voog/wiki/Workaround-for-sorting-pages-by-data-values)
