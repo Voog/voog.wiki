@@ -12,10 +12,10 @@ Welcome to the Voog developers wiki — a place for neat tricks, dirty hacks and
 
 [Tracking Ecommerce in Google Analytics](https://gitlab.com/randohinn/Voog-GACommerce)
 
-[Voog cookies](https://github.com/Voog/voog/wiki/Voog-cookies)
-
 [Making Ecomerce variations look pretty](https://gitlab.com/randohinn/Voog-Variaator)
 
 [Sorting pages by data values](https://github.com/Voog/voog/wiki/Workaround-for-sorting-pages-by-data-values)
 
 [Lightbox for single images in content areas](https://github.com/Voog/voog/wiki/Adding-lightbox-to-all-content-area-images)
+
+[Voog cookies](https://github.com/Voog/voog/wiki/Voog-cookies)
